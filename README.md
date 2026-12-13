@@ -1,3 +1,5 @@
+![Brain Scan Checker](assets/banner.svg)
+
 # 🧠 Brain Tumor Detection Using CNN
 
 This project implements a Convolutional Neural Network (CNN) to detect brain tumors from MRI scans. The goal is to assist in early detection and diagnosis using automated deep learning models trained on medical imaging data.
